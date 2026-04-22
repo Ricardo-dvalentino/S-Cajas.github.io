@@ -1,0 +1,45 @@
+body {
+    font-family: Arial;
+}
+
+/* CONTENEDOR */
+.contenedor {
+    display: flex;
+    justify-content: center;
+}
+
+/* CAJA PRINCIPAL */
+.caja {
+
+    /* TAMAÑO */
+    min-width: 300px;
+    min-height: 150px;
+
+    /* COLOR */
+    background-color: lightgray;
+    color: black;
+
+    /* MARGIN (4 lados diferentes) */
+    margin: 20px 30px 40px 50px;
+
+    /* PADDING (4 lados diferentes) */
+    padding: 10px 15px 20px 25px;
+
+    /* BORDER (cada lado diferente) */
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+
+    /* BORDER RADIUS (4 esquinas diferentes) */
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 40px;
+}
+
+/* PÁRRAFOS */
+.caja p {
+    margin-bottom: 10px;
+    text-align: justify;
+}

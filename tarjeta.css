@@ -1,0 +1,45 @@
+body {
+    font-family: Arial;
+}
+
+/* CONTENEDOR */
+.contenedor {
+    text-align: center;
+}
+
+/* TARJETAS */
+.tarjeta {
+    display: inline-block;
+
+    /* TAMAÑO */
+    min-width: 300px;
+    min-height: 150px;
+
+    /* COLORES */
+    background-color: steelblue;
+    color: white;
+
+    /* MARGIN EXACTO */
+    margin: 20px 30px 40px 50px;
+
+    /* PADDING EXACTO */
+    padding: 10px 15px 20px 25px;
+
+    /* BORDER (cada lado diferente) */
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+
+    /* BORDER RADIUS */
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 40px;
+}
+
+/* TEXTO RESALTADO */
+.tarjeta span {
+    font-weight: bold;
+    color: yellow;
+}

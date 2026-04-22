@@ -1,0 +1,68 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+body div{
+    background-color: linear-gradient(to bottom, #011b25, #3d0b0f)
+}
+/* HEADER */
+header {
+    background-color: rgb(0, 42, 56);
+    color: white;
+    padding: 20px;
+}
+
+/* NAV */
+nav {
+    list-style: none;
+}
+
+/* CAJAS (botones) */
+#caja1, #caja2, #caja3 {
+    display: inline-block;
+
+    /* MARGIN */
+    margin: 20px 30px 40px 50px;
+
+    /* PADDING */
+    padding: 10px 15px 20px 25px;
+
+    /* BORDER (cada lado diferente) */
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+
+    /* BORDER RADIUS */
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 40px;
+
+    background-color: lightgray;
+    cursor: pointer;
+}
+
+/* EFECTO HOVER */
+#caja1:hover, #caja2:hover, #caja3:hover {
+    background-color: gray;
+    color: white;
+}
+
+/* MAIN */
+main {
+    background-color: #011b25;
+    color: white;
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+/* FOOTER */
+footer {
+    background-color: #011b25;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+}
